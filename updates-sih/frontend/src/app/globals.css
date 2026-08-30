@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: #e11d2e;
+  color: #ffffff;
+}
+
+.card {
+  @apply bg-white border border-line rounded-card;
+}
+
+.demo-badge {
+  @apply inline-flex items-center gap-1.5 rounded-full bg-ink text-white text-[11px] font-semibold tracking-wide px-2.5 py-1 uppercase;
+}
+
+.live-dot {
+  @apply inline-block w-2 h-2 rounded-full bg-accent animate-pulse;
+}
